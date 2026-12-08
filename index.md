@@ -8,6 +8,7 @@ Small, carefully made apps for iPhone, iPad, Mac and Apple Watch, built by Aleks
 - **Flippin** — flashcards you can hear and speak, in 30+ languages. https://apps.apple.com/app/id6748499528 · https://www.flippin.app
 - **Replex** — strength training log for iPhone and Apple Watch, with plans and an AI coach. https://apps.apple.com/app/id6476805884 · https://alexriakhin.com/Replex/
 - **PureBite** — intermittent fasting tracker with Lock Screen timer, Ramadan mode and recipes. https://apps.apple.com/app/id6505026086 · https://alexriakhin.com/PureBite/
+- **Metronome That Listens To You** — a metronome that hears you play and tells you, note by note, if you're early, late or on time, with a speed ladder to your target tempo. https://apps.apple.com/app/id6820200041 · https://alexriakhin.com/Metronome/
 - **Guaraní Converter** — Paraguayan guaraní currency converter. https://apps.apple.com/app/id6760961975
 - **Price Wizard** — territory pricing for App Store subscriptions and in-app purchases. https://apps.apple.com/app/id6759319356
 
