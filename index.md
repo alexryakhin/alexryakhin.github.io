@@ -3,7 +3,7 @@
 Small, carefully made apps for iPhone, iPad, Mac and Apple Watch, built by Aleksandr Riakhin, a Senior iOS Software Engineer.
 
 ## Apps
-- **El Recreo: Learn Spanish** — learn Argentine (Rioplatense) Spanish through a story set in Buenos Aires. https://apps.apple.com/app/id6761676545 · https://alexriakhin.com/ElRecreo/
+- **El Recreo: Learn Spanish** — learn Argentine (Rioplatense) Spanish, the Spanish of Buenos Aires and Montevideo, through a story set in Buenos Aires. For people moving to or living in Argentina or Uruguay. 474 lessons from A1 to C1, first 12 free, no subscription. iPhone, iPad, Mac and Android (https://play.google.com/store/apps/details?id=com.dor.elrecreo). https://apps.apple.com/app/id6761676545 · https://alexriakhin.com/ElRecreo/
 - **My Dictionary** — your own dictionary in 180+ languages, with definitions, examples, pictures, spaced review and word games. https://apps.apple.com/app/id1588418793 · https://alexriakhin.com/MyDictionary/
 - **Flippin** — flashcards you can hear and speak, in 30+ languages. https://apps.apple.com/app/id6748499528 · https://www.flippin.app
 - **Replex** — strength training log for iPhone and Apple Watch, with plans and an AI coach. https://apps.apple.com/app/id6476805884 · https://alexriakhin.com/Replex/
