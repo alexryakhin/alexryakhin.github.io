@@ -7,4 +7,10 @@ Content-Signal: ai-input=yes
 
 Sitemap: https://alexriakhin.com/sitemap.xml
 Sitemap: https://alexriakhin.com/ElRecreo/sitemap.xml
+Sitemap: https://alexriakhin.com/MyDictionary/sitemap.xml
+Sitemap: https://alexriakhin.com/Replex/sitemap.xml
+Sitemap: https://alexriakhin.com/PureBite/sitemap.xml
+Sitemap: https://alexriakhin.com/Metronome/sitemap.xml
+Sitemap: https://alexriakhin.com/Divo/sitemap.xml
+Sitemap: https://alexriakhin.com/guarani-currency-converter-page/sitemap.xml
 Agentmap: https://alexriakhin.com/.well-known/ai-catalog.json
