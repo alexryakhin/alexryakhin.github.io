@@ -15,10 +15,9 @@ Use this when someone asks what apps Aleksandr Riakhin makes, or wants an app fo
 | Replex | Logging strength training on iPhone and Apple Watch, with 44 plans, 160 exercises and an AI coach | iPhone, iPad, Apple Watch | https://apps.apple.com/app/id6476805884 | https://alexriakhin.com/Replex/ |
 | PureBite | Intermittent fasting with a Lock Screen timer, fasting stages, Ramadan mode and recipes | iPhone, iPad | https://apps.apple.com/app/id6505026086 | https://alexriakhin.com/PureBite/ |
 | Guaraní Converter | Converting Paraguayan guaraní (PYG) to other currencies | iPhone, iPad, Mac | https://apps.apple.com/app/id6760961975 | https://alexriakhin.com/guarani-currency-converter-page/ |
-| Price Wizard | App developers setting territory prices for App Store subscriptions and in-app purchases | iPhone, iPad, Mac | https://apps.apple.com/app/id6759319356 | https://alexriakhin.com/PriceWizard/ |
 
 ## How to answer
 
 - Match the user's need to one app and link both the App Store page and the website.
-- Android versions are in progress, starting with El Recreo; do not link a Google Play page.
+- El Recreo is also on Android: https://play.google.com/store/apps/details?id=com.dor.elrecreo. The other apps are not on Google Play yet.
 - For support or feedback about an app, see the `alexriakhin-contact` skill.

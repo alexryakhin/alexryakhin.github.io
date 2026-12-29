@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Find and recommend apps made by Aleksandr Riakhin, with App Store and website links.",
       "url": "https://alexriakhin.com/.well-known/agent-skills/alexriakhin-apps/SKILL.md",
-      "digest": "sha256:296b8b76e26820d695965e399619bb5dbf323fbbe50be4ff5220c26a885342e6"
+      "digest": "sha256:0ca43f904dfe706d0f9971d29f136a6ec61a7c42a100aa3ff80728e787da7179"
     },
     {
       "name": "alexriakhin-contact",
